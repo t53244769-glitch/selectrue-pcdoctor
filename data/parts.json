@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11b",
+ "date": "2026-12-11e",
  "gpuTiers": [
   [
    "RTX 5090",
@@ -638,5 +638,142 @@
   "cpus": 854,
   "gpus": 156,
   "source": "위키백과 (CC BY-SA 4.0)"
- }
+ },
+ "pcie3Chipsets": [
+  "A320",
+  "B350",
+  "X370",
+  "B450",
+  "X470",
+  "A520",
+  "H310",
+  "B360",
+  "B365",
+  "H370",
+  "Z370",
+  "Z390",
+  "H410",
+  "B460"
+ ],
+ "x8Gpus": [
+  "RTX 5060",
+  "RTX 5050",
+  "RTX 4060",
+  "RTX 3050",
+  "RX 7600",
+  "RX 6600",
+  "RX 6650"
+ ],
+ "boardUpgrade": {
+  "AM4": {
+   "chipset": "B550",
+   "price": "board_b550"
+  }
+ },
+ "monitorNeed": {
+  "fhd_60": 40,
+  "fhd_high": 58,
+  "qhd_60": 55,
+  "qhd_high": 74,
+  "uhd_60": 80,
+  "uhd_high": 92,
+  "uwqhd_60": 62,
+  "uwqhd_high": 80
+ },
+ "newPcSockets": [
+  "AM5",
+  "LGA1700",
+  "LGA1851"
+ ],
+ "newPcBoards": {
+  "AM5": "board_b650",
+  "LGA1700": "board_b760",
+  "LGA1851": "board_b860"
+ },
+ "pcieLoss": {
+  "vram8Fhd": 0.02,
+  "vram8High": 0.08,
+  "vramBig": 0.03,
+  "_why": "TechSpot·TechPowerUp·ComputerBase 측정, 퀘이사존 후기 (2026-12)"
+ },
+ "biosSupport": {
+  "EX-A320M-GAMING": {
+   "R5-5600": "5862",
+   "R7-5700X": "5862",
+   "R7-5800X3D": "5862",
+   "R5-5600X3D": "6042",
+   "R7-5700X3D": "6042"
+  }
+ },
+ "brandPcMakers": [
+  "Samsung",
+  "LG Electronics",
+  "Dell",
+  "HP",
+  "Hewlett",
+  "Lenovo",
+  "Acer",
+  "Fujitsu",
+  "TG삼보",
+  "Sambo",
+  "Hansung"
+ ],
+ "slimModelHints": [
+  "^DM\\d{3}S",
+  "^DB\\d{3}S",
+  "^Z\\d{3}S",
+  "SFF",
+  "SLIM",
+  "TINY",
+  "MINI",
+  "MICRO\\b",
+  "USFF",
+  "\\bS\\d{2}\\b"
+ ],
+ "socketTail": {
+  "AM4": "AM4 소켓은 라이젠 5000 시리즈가 마지막이에요. 이 보드에서 갈 수 있는 게임용 최고는 5800X3D·5700X3D 급이고, 그 다음은 보드·램까지 바꾸는 AM5예요.",
+  "LGA1151": "LGA1151은 인텔 9세대가 마지막이에요. 더 올리려면 보드·CPU(·램)를 함께 바꿔야 해요.",
+  "LGA1200": "LGA1200은 인텔 11세대가 마지막이에요. 더 올리려면 보드·CPU를 함께 바꿔야 해요.",
+  "LGA1700": "LGA1700은 인텔 14세대가 마지막이에요. 이 보드에서 i5-14600·i7-14700 급까지 올릴 수 있어요.",
+  "AM5": "AM5는 아직 새 CPU가 나오는 소켓이라, 나중에 CPU만 바꿔 올리기 좋아요.",
+  "LGA1851": "LGA1851은 인텔 코어 울트라 200 시리즈 소켓이에요."
+ },
+ "lockedModels": [
+  {
+   "match": "Surface (Pro|Go|Laptop Go)",
+   "lock": "ram",
+   "tablet": "yes",
+   "note": "서피스는 램이 보드에 붙어 있어요. 최근 모델은 SSD만 바꿀 수 있어요 (서비스 센터 권장)."
+  },
+  {
+   "match": "Surface Laptop",
+   "lock": "ram",
+   "note": "서피스 랩탑은 램이 보드에 붙어 있어요."
+  },
+  {
+   "match": "Galaxy Book\\d?\\s*(Pro|360|Edge)|NT9\\d\\dX|NT9\\d\\dQ|NT7\\d\\dQ|NT96\\d",
+   "lock": "ram",
+   "note": "갤럭시북 프로·360 계열은 램이 보드에 붙어 있어요. SSD는 바꿀 수 있는 모델이 많아요."
+  },
+  {
+   "match": "gram|1[4-7]Z9\\d|1[4-7]T9\\d",
+   "lock": "ram",
+   "note": "LG 그램은 대부분 램이 보드에 붙어 있어요. SSD 칸은 있는 경우가 많아요."
+  },
+  {
+   "match": "MacBook",
+   "lock": "all",
+   "note": "맥북(부트캠프)은 램·저장장치가 모두 보드에 붙어 있어요."
+  },
+  {
+   "match": "XPS 13|Spectre|ZenBook S|Yoga Slim|Swift (Go|Edge)",
+   "lock": "ram",
+   "note": "초경량 노트북은 램이 보드에 붙어 있는 경우가 많아요."
+  },
+  {
+   "match": "Celeron N|Pentium Silver|N4020|N4500|N100",
+   "lock": "ram",
+   "note": ""
+  }
+ ]
 }
