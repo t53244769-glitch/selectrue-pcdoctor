@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11b",
- "version": "1.2.2",
+ "date": "2026-12-11e",
+ "version": "1.2.3",
  "remote": {
   "prices": "https://raw.githubusercontent.com/t53244769-glitch/selectrue-pcdoctor/main/data/prices.json",
   "parts": "https://raw.githubusercontent.com/t53244769-glitch/selectrue-pcdoctor/main/data/parts.json",
@@ -42,7 +42,7 @@
   "diskMB": 1024
  },
  "contact": "",
- "latestVersion": "1.2.2",
+ "latestVersion": "1.2.3",
  "downloadUrl": "https://github.com/t53244769-glitch/selectrue-pcdoctor/releases/latest",
  "tips": [
   {
