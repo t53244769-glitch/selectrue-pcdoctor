@@ -1,0 +1,679 @@
+{
+ "date": "2026-12-11",
+ "fields": [
+  {
+   "id": "office",
+   "label": "인터넷·유튜브·사무(문서·엑셀)",
+   "short": "사무·인터넷",
+   "preview": true,
+   "newPc": "office",
+   "need": {
+    "cpu": 30,
+    "gpu": 12,
+    "ram": 35,
+    "disk": 50
+   },
+   "follow": [
+    {
+     "id": "office_load",
+     "text": "평소에 창을 얼마나 띄워 놓고 쓰세요?",
+     "options": [
+      {
+       "label": "인터넷 창 몇 개 정도"
+      },
+      {
+       "label": "인터넷 탭 수십 개 + 엑셀·한글 여러 개",
+       "need": {
+        "ram": 65,
+        "cpu": 40
+       }
+      },
+      {
+       "label": "대용량 엑셀(수만 줄)·업무 프로그램 여러 개",
+       "need": {
+        "ram": 65,
+        "cpu": 50
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "game",
+   "label": "게임",
+   "short": "게임",
+   "preview": true,
+   "newPc": "game",
+   "need": {
+    "cpu": 45,
+    "gpu": 40,
+    "ram": 50,
+    "disk": 55
+   },
+   "follow": [
+    {
+     "id": "game_type",
+     "text": "주로 어떤 게임을 하세요?",
+     "options": [
+      {
+       "label": "가벼운 게임 (롤·발로란트·메이플·디아블로2 레저렉션 등)",
+       "need": {
+        "cpu": 50,
+        "gpu": 42,
+        "ram": 50
+       }
+      },
+      {
+       "label": "중간급 (배그·오버워치·로스트아크 등)",
+       "need": {
+        "cpu": 62,
+        "gpu": 60,
+        "ram": 65
+       }
+      },
+      {
+       "label": "최신 대작 (AAA 신작, 높은 옵션)",
+       "need": {
+        "cpu": 72,
+        "gpu": 78,
+        "ram": 65,
+        "disk": 70
+       }
+      }
+     ]
+    },
+    {
+     "id": "game_res",
+     "text": "원하는 화질은요?",
+     "options": [
+      {
+       "label": "FHD · 60프레임이면 충분"
+      },
+      {
+       "label": "FHD · 144프레임 이상",
+       "need": {
+        "cpu": 68,
+        "gpu": 58
+       }
+      },
+      {
+       "label": "QHD (2K)",
+       "need": {
+        "gpu": 66
+       }
+      },
+      {
+       "label": "4K",
+       "need": {
+        "gpu": 88,
+        "cpu": 70
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "label": "사진 정리·편집",
+   "short": "사진 정리·편집",
+   "preview": true,
+   "newPc": "creator",
+   "need": {
+    "cpu": 42,
+    "gpu": 20,
+    "ram": 50,
+    "disk": 62
+   },
+   "follow": [
+    {
+     "id": "photo_tool",
+     "text": "사진으로 주로 뭘 하세요?",
+     "options": [
+      {
+       "label": "정리·앨범 보기 위주"
+      },
+      {
+       "label": "라이트룸·포토샵으로 보정",
+       "need": {
+        "cpu": 60,
+        "ram": 65,
+        "gpu": 35
+       }
+      },
+      {
+       "label": "RAW 대량 보정 (행사·웨딩 등)",
+       "need": {
+        "cpu": 72,
+        "ram": 85,
+        "disk": 80,
+        "gpu": 45
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "label": "영상 편집·유튜브 제작",
+   "short": "영상 편집",
+   "preview": false,
+   "newPc": "creator",
+   "need": {
+    "cpu": 58,
+    "gpu": 40,
+    "ram": 62,
+    "disk": 68
+   },
+   "follow": [
+    {
+     "id": "video_tool",
+     "text": "어떤 프로그램을 쓰세요?",
+     "options": [
+      {
+       "label": "캡컷·곰믹스 같은 간단 편집"
+      },
+      {
+       "label": "프리미어·다빈치 리졸브",
+       "need": {
+        "gpu": 55,
+        "ram": 65,
+        "cpu": 65
+       }
+      }
+     ]
+    },
+    {
+     "id": "video_res",
+     "text": "편집하는 영상 화질은요?",
+     "options": [
+      {
+       "label": "FHD"
+      },
+      {
+       "label": "4K",
+       "need": {
+        "cpu": 78,
+        "gpu": 62,
+        "ram": 85,
+        "disk": 85
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "label": "그래픽·디자인 (포토샵·일러스트)",
+   "short": "그래픽 작업",
+   "preview": false,
+   "newPc": "creator",
+   "need": {
+    "cpu": 50,
+    "gpu": 32,
+    "ram": 62,
+    "disk": 62
+   },
+   "follow": [
+    {
+     "id": "design_size",
+     "text": "작업 크기는요?",
+     "options": [
+      {
+       "label": "웹·SNS용 이미지"
+      },
+      {
+       "label": "인쇄용 대형·레이어가 많은 작업",
+       "need": {
+        "ram": 85,
+        "cpu": 60
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cad3d",
+   "label": "3D·CAD (블렌더·오토캐드·스케치업)",
+   "short": "3D·CAD",
+   "preview": false,
+   "newPc": "creator",
+   "need": {
+    "cpu": 55,
+    "gpu": 38,
+    "ram": 62,
+    "disk": 62
+   },
+   "follow": [
+    {
+     "id": "cad_tool",
+     "text": "주로 어떤 작업이에요?",
+     "options": [
+      {
+       "label": "2D 도면 (오토캐드 등)"
+      },
+      {
+       "label": "3D 모델링 (스케치업·라이노 등)",
+       "need": {
+        "gpu": 62,
+        "cpu": 62
+       }
+      },
+      {
+       "label": "렌더링 (블렌더·V-Ray·트윈모션 등)",
+       "need": {
+        "cpu": 80,
+        "gpu": 80,
+        "ram": 85
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "개발·코딩",
+   "short": "개발",
+   "preview": false,
+   "newPc": "office",
+   "need": {
+    "cpu": 52,
+    "gpu": 15,
+    "ram": 62,
+    "disk": 70
+   },
+   "follow": [
+    {
+     "id": "dev_kind",
+     "text": "어떤 개발을 하세요?",
+     "options": [
+      {
+       "label": "웹·앱 개발"
+      },
+      {
+       "label": "안드로이드·게임 엔진 (유니티·언리얼)",
+       "need": {
+        "cpu": 68,
+        "gpu": 55,
+        "ram": 85,
+        "disk": 80
+       }
+      },
+      {
+       "label": "가상머신·도커를 여러 개",
+       "need": {
+        "ram": 85,
+        "cpu": 65
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stream",
+   "label": "방송·스트리밍",
+   "short": "방송",
+   "preview": false,
+   "newPc": "game",
+   "need": {
+    "cpu": 55,
+    "gpu": 45,
+    "ram": 62,
+    "disk": 55
+   },
+   "follow": [
+    {
+     "id": "stream_kind",
+     "text": "어떤 방송이에요?",
+     "options": [
+      {
+       "label": "캠·토크 방송"
+      },
+      {
+       "label": "게임 방송 (한 PC로 게임 + 송출)",
+       "need": {
+        "cpu": 75,
+        "gpu": 68,
+        "ram": 70
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "label": "음악 작업 (작곡·녹음)",
+   "short": "음악 작업",
+   "preview": false,
+   "newPc": "office",
+   "need": {
+    "cpu": 50,
+    "gpu": 10,
+    "ram": 60,
+    "disk": 62
+   },
+   "follow": [
+    {
+     "id": "music_kind",
+     "text": "어떤 작업이에요?",
+     "options": [
+      {
+       "label": "간단한 녹음·편집"
+      },
+      {
+       "label": "가상악기를 많이 쓰는 작곡",
+       "need": {
+        "cpu": 68,
+        "ram": 85,
+        "disk": 75
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI 작업 (이미지 생성·로컬 AI)",
+   "short": "AI 작업",
+   "preview": false,
+   "newPc": "creator",
+   "need": {
+    "cpu": 40,
+    "gpu": 25,
+    "ram": 50,
+    "disk": 55
+   },
+   "follow": [
+    {
+     "id": "ai_kind",
+     "text": "어떤 AI를 쓰세요?",
+     "options": [
+      {
+       "label": "웹 AI (ChatGPT·Claude 등)만"
+      },
+      {
+       "label": "이미지 생성 (스테이블 디퓨전 등)",
+       "need": {
+        "gpu": 82,
+        "ram": 70,
+        "disk": 70
+       }
+      },
+      {
+       "label": "내 PC에서 돌리는 AI (Ollama 등)",
+       "need": {
+        "gpu": 85,
+        "ram": 85,
+        "disk": 70
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stock",
+   "label": "주식·멀티 모니터",
+   "short": "주식·멀티 모니터",
+   "preview": false,
+   "newPc": "office",
+   "need": {
+    "cpu": 40,
+    "gpu": 22,
+    "ram": 55,
+    "disk": 50
+   },
+   "follow": [
+    {
+     "id": "monitors",
+     "text": "모니터는 몇 대 쓰세요?",
+     "options": [
+      {
+       "label": "1~2대"
+      },
+      {
+       "label": "3~4대",
+       "need": {
+        "gpu": 35,
+        "ram": 65
+       }
+      },
+      {
+       "label": "5대 이상",
+       "need": {
+        "gpu": 45,
+        "ram": 70
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "common": [
+  {
+   "id": "pain",
+   "text": "언제 제일 답답하세요?",
+   "explain": "느린 원인이 부품이 아니라 켜 둔 프로그램일 수도 있어요. 그럴 땐 결과에서 '시작 앱 정리'부터 알려 드려요.",
+   "options": [
+    {
+     "label": "부팅이 느려요",
+     "boost": {
+      "disk": 30
+     }
+    },
+    {
+     "label": "프로그램을 열 때",
+     "boost": {
+      "disk": 25,
+      "ram": 10
+     }
+    },
+    {
+     "label": "창을 여러 개 띄우면 버벅여요",
+     "boost": {
+      "ram": 30
+     }
+    },
+    {
+     "label": "게임이 끊겨요",
+     "boost": {
+      "gpu": 25,
+      "cpu": 10
+     }
+    },
+    {
+     "label": "사진·영상을 불러올 때",
+     "boost": {
+      "disk": 20,
+      "ram": 15
+     }
+    },
+    {
+     "label": "렌더링·인코딩이 오래 걸려요",
+     "boost": {
+      "cpu": 30
+     }
+    },
+    {
+     "label": "딱히 없어요"
+    }
+   ],
+   "multi": true,
+   "hint": "해당하는 걸 모두 골라 주세요. 실측 결과와 맞춰 진짜 원인을 찾아요."
+  },
+  {
+   "id": "budget",
+   "text": "업그레이드 예산은 어느 정도예요?",
+   "explain": "세 가지 안을 모두 이 예산 안에서 골라요. 추천 부품이 지금 PC와 맞는지(소켓·램 규격·파워)도 함께 확인해요.",
+   "options": [
+    {
+     "label": "10만 원 이하",
+     "set": {
+      "budget": "100000"
+     }
+    },
+    {
+     "label": "30만 원 정도",
+     "set": {
+      "budget": "300000"
+     }
+    },
+    {
+     "label": "50만 원 정도",
+     "set": {
+      "budget": "500000"
+     }
+    },
+    {
+     "label": "100만 원 정도",
+     "set": {
+      "budget": "1000000"
+     }
+    },
+    {
+     "label": "새로 사도 괜찮아요",
+     "set": {
+      "budget": "3000000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "text": "이 컴퓨터는 몇 년째 쓰고 계세요?",
+   "options": [
+    {
+     "label": "1~2년",
+     "set": {
+      "age": "1"
+     }
+    },
+    {
+     "label": "3~4년",
+     "set": {
+      "age": "3"
+     }
+    },
+    {
+     "label": "5~6년",
+     "set": {
+      "age": "5"
+     }
+    },
+    {
+     "label": "7~9년",
+     "set": {
+      "age": "7"
+     }
+    },
+    {
+     "label": "10년 이상",
+     "set": {
+      "age": "10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "used",
+   "text": "중고 부품도 괜찮으세요?",
+   "explain": "'중고도 괜찮아요'를 고르면 중고 가격과 확인할 점도 보여 드려요. 호환 확인 결과는 중고 부품에도 똑같이 적용돼요.",
+   "options": [
+    {
+     "label": "새 제품만",
+     "set": {
+      "used": "no"
+     }
+    },
+    {
+     "label": "중고도 괜찮아요",
+     "set": {
+      "used": "yes"
+     }
+    },
+    {
+     "label": "잘 모르겠어요",
+     "set": {
+      "used": "unsure"
+     }
+    }
+   ],
+   "hint": "중고로 사도 되는 부품과 절대 사면 안 되는 부품을 구분해서 알려드려요."
+  },
+  {
+   "id": "photoStore",
+   "text": "가족·아이 사진은 보통 어디에 보관하세요?",
+   "options": [
+    {
+     "label": "폰에만",
+     "set": {
+      "photoStore": "phone"
+     }
+    },
+    {
+     "label": "컴퓨터에",
+     "set": {
+      "photoStore": "pc"
+     }
+    },
+    {
+     "label": "외장하드에 따로",
+     "set": {
+      "photoStore": "hdd"
+     }
+    },
+    {
+     "label": "클라우드 (구글 포토·MYBOX 등)",
+     "set": {
+      "photoStore": "cloud"
+     }
+    },
+    {
+     "label": "여기저기 흩어져 있어요",
+     "set": {
+      "photoStore": "scattered"
+     }
+    }
+   ]
+  },
+  {
+   "id": "photoCount",
+   "text": "사진은 대략 몇 장쯤 될까요?",
+   "options": [
+    {
+     "label": "1천 장 이하",
+     "set": {
+      "photoCount": "1k"
+     }
+    },
+    {
+     "label": "1만 장 정도",
+     "set": {
+      "photoCount": "10k"
+     }
+    },
+    {
+     "label": "수만 장 이상",
+     "set": {
+      "photoCount": "50k"
+     }
+    },
+    {
+     "label": "잘 모르겠어요",
+     "set": {
+      "photoCount": "unknown"
+     }
+    }
+   ]
+  }
+ ]
+}
