@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-11",
+ "version": "1.2.1",
+ "remote": {
+  "prices": "https://raw.githubusercontent.com/t53244769-glitch/selectrue-pcdoctor/main/data/prices.json",
+  "parts": "https://raw.githubusercontent.com/t53244769-glitch/selectrue-pcdoctor/main/data/parts.json",
+  "survey": "https://raw.githubusercontent.com/t53244769-glitch/selectrue-pcdoctor/main/data/survey.json",
+  "config": "https://raw.githubusercontent.com/t53244769-glitch/selectrue-pcdoctor/main/data/config.json",
+  "model": "https://raw.githubusercontent.com/t53244769-glitch/selectrue-pcdoctor/main/data/model.json"
+ },
+ "links": {
+  "upgradePage": "https://selectrue.tistory.com/6",
+  "selectrue": "",
+  "tistoryPost": "https://selectrue.tistory.com/4",
+  "feedback": "",
+  "partPosts": {
+   "cpu": "",
+   "gpu": "",
+   "ram": "",
+   "ssd": "",
+   "board": "",
+   "psu": "",
+   "newpc": ""
+  },
+  "usedSearch": {
+   "번개장터": "https://m.bunjang.co.kr/search/products?q={q}",
+   "중고나라": "https://web.joongna.com/search/{q}",
+   "당근": "https://www.daangn.com/kr/buy-sell/?search={q}"
+  },
+  "priceSearch": {
+   "다나와 현금가 보기": "https://search.danawa.com/dsearch.php?query={q}",
+   "네이버 쇼핑": "https://search.shopping.naver.com/search/all?query={q}"
+  },
+  "coupang": {}
+ },
+ "minSampleForStats": 30,
+ "quickMinSec": 9,
+ "precise": {
+  "cpuSingleSec": 12,
+  "cpuMultiSec": 60,
+  "memSec": 10,
+  "diskMB": 1024
+ },
+ "contact": "",
+ "latestVersion": "1.2.1",
+ "downloadUrl": "https://github.com/t53244769-glitch/selectrue-pcdoctor/releases/latest",
+ "tips": [
+  {
+   "topic": "single",
+   "kicker": "지금 측정: CPU 한 코어 속도",
+   "title": "코어가 많다고 무조건 빠른 건 아니에요",
+   "text": "게임·사무는 코어 하나의 속도가, 영상 인코딩·렌더링은 코어 수가 더 중요해요."
+  },
+  {
+   "topic": "multi",
+   "kicker": "지금 측정: CPU 전체 코어",
+   "title": "모든 코어에 1분 동안 부하를 걸어요",
+   "text": "열이 잘 빠지지 않으면 CPU가 스스로 속도를 낮춰요. 먼지 청소만으로 성능이 돌아오는 경우도 많아요."
+  },
+  {
+   "topic": "heat",
+   "kicker": "지금 측정: 발열",
+   "title": "1분 뒤에도 같은 속도가 나오는지 봐요",
+   "text": "처음엔 빠르다가 점점 느려지면 '쓰로틀링'이에요. 부품을 사기 전에 쿨러와 써멀구리스부터 점검하세요."
+  },
+  {
+   "topic": "mem",
+   "kicker": "지금 측정: 메모리",
+   "title": "램은 '부족할 때만' 티가 나요",
+   "text": "넉넉하면 더 늘려도 체감이 거의 없어요. 같은 램 2개를 꽂으면 듀얼 채널로 더 빨라져요."
+  },
+  {
+   "topic": "disk",
+   "kicker": "지금 측정: 저장장치",
+   "title": "부팅이 느리다면 대부분 저장장치 탓",
+   "text": "하드디스크(HDD)를 SSD로 바꾸는 게 체감이 가장 큰 업그레이드인 경우가 많아요."
+  },
+  {
+   "topic": "disk",
+   "kicker": "알고 계셨나요?",
+   "title": "스마트폰 사진 한 장은 보통 3~5MB",
+   "text": "1만 장이면 수십 GB예요. 흔들린 사진과 중복 사진만 걸러도 공간이 꽤 돌아와요."
+  },
+  {
+   "topic": "any",
+   "kicker": "알고 계셨나요?",
+   "title": "사진은 두 곳에 보관하세요",
+   "text": "PC 하드 한 곳에만 있으면 고장 한 번에 추억이 사라질 수 있어요. 원본용 외장하드를 따로 두면 안전해요."
+  },
+  {
+   "topic": "any",
+   "kicker": "알고 계셨나요?",
+   "title": "드라이버도 성능이에요",
+   "text": "그래픽 드라이버가 안 깔려 있거나 너무 오래되면 같은 부품도 제 성능을 못 내요."
+  },
+  {
+   "topic": "any",
+   "kicker": "알고 계셨나요?",
+   "title": "중고로 사도 되는 부품, 안 되는 부품",
+   "text": "CPU·램은 중고도 괜찮지만, 파워·SSD·하드는 수명이 닳는 부품이라 새 제품을 권해요."
+  },
+  {
+   "topic": "any",
+   "kicker": "알고 계셨나요?",
+   "title": "인터넷이 느린 건 PC 탓이 아닐 수도",
+   "text": "웹페이지가 느리게 열리면 공유기나 인터넷 회선 문제인 경우가 많아요."
+  },
+  {
+   "topic": "any",
+   "kicker": "알고 계셨나요?",
+   "title": "부품 사기 전에 시작 앱부터",
+   "text": "작업 관리자 › 시작 앱에서 안 쓰는 프로그램을 끄면 부팅과 반응이 빨라지는 경우가 많아요."
+  }
+ ]
+}
