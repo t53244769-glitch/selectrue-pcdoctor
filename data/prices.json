@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-11",
+ "estimated": false,
+ "source": "다나와 가격비교 인기 상품 최저가 기준 (2026-12-11 확인) · 메모리 가격 급등 반영",
+ "items": {
+  "ram_ddr3_4": {
+   "name": "DDR3 4GB",
+   "min": 12000,
+   "max": 25000
+  },
+  "ram_ddr3_8": {
+   "name": "DDR3 8GB",
+   "min": 20000,
+   "max": 40000
+  },
+  "ram_ddr3_16": {
+   "name": "DDR3 16GB",
+   "min": 40000,
+   "max": 80000
+  },
+  "ram_ddr3_32": {
+   "name": "DDR3 32GB",
+   "min": 80000,
+   "max": 150000
+  },
+  "ram_ddr3_64": {
+   "name": "DDR3 64GB",
+   "min": 160000,
+   "max": 300000
+  },
+  "ram_ddr4_4": {
+   "name": "DDR4 4GB",
+   "min": 40000,
+   "max": 60000
+  },
+  "ram_ddr4_8": {
+   "name": "DDR4 8GB",
+   "min": 75000,
+   "max": 95000
+  },
+  "ram_ddr4_16": {
+   "name": "DDR4 16GB",
+   "min": 150000,
+   "max": 200000
+  },
+  "ram_ddr4_32": {
+   "name": "DDR4 32GB",
+   "min": 290000,
+   "max": 480000
+  },
+  "ram_ddr4_64": {
+   "name": "DDR4 64GB",
+   "min": 580000,
+   "max": 960000
+  },
+  "ram_ddr5_4": {
+   "name": "DDR5 8GB (DDR5는 8GB부터)",
+   "min": 170000,
+   "max": 190000
+  },
+  "ram_ddr5_8": {
+   "name": "DDR5 8GB",
+   "min": 175000,
+   "max": 190000
+  },
+  "ram_ddr5_16": {
+   "name": "DDR5 16GB",
+   "min": 345000,
+   "max": 390000
+  },
+  "ram_ddr5_32": {
+   "name": "DDR5 32GB",
+   "min": 740000,
+   "max": 860000
+  },
+  "ram_ddr5_64": {
+   "name": "DDR5 64GB",
+   "min": 1480000,
+   "max": 1720000
+  },
+  "ssd_500": {
+   "name": "SSD 500GB",
+   "min": 180000,
+   "max": 280000
+  },
+  "ssd_1tb": {
+   "name": "SSD 1TB",
+   "min": 250000,
+   "max": 330000
+  },
+  "nvme_1tb": {
+   "name": "NVMe SSD 1TB",
+   "min": 250000,
+   "max": 330000
+  },
+  "gpu_entry": {
+   "name": "RTX 5050급",
+   "min": 625000,
+   "max": 650000
+  },
+  "gpu_main": {
+   "name": "RTX 5060급",
+   "min": 680000,
+   "max": 720000
+  },
+  "gpu_upper": {
+   "name": "RTX 5060 Ti 16GB급",
+   "min": 860000,
+   "max": 1250000
+  },
+  "gpu_high": {
+   "name": "RTX 5070급",
+   "min": 1390000,
+   "max": 1510000
+  },
+  "gpu_top": {
+   "name": "RTX 5070 Ti급",
+   "min": 2170000,
+   "max": 2350000
+  },
+  "gpu_ultra": {
+   "name": "RTX 5080급",
+   "min": 3310000,
+   "max": 3700000
+  },
+  "platform_entry": {
+   "name": "보급형 보드+CPU+DDR5 16GB",
+   "min": 730000,
+   "max": 890000
+  },
+  "platform_mid": {
+   "name": "중급형 보드+CPU+DDR5 32GB",
+   "min": 1200000,
+   "max": 1450000
+  },
+  "newpc_office": {
+   "name": "사무용 완본체",
+   "min": 830000,
+   "max": 1400000
+  },
+  "newpc_game": {
+   "name": "게임용 완본체",
+   "min": 1570000,
+   "max": 2050000
+  },
+  "newpc_creator": {
+   "name": "작업용 완본체",
+   "min": 2800000,
+   "max": 4200000
+  },
+  "newpc_laptop_office": {
+   "name": "사무용 노트북",
+   "min": 900000,
+   "max": 1600000
+  },
+  "newpc_laptop_game": {
+   "name": "게임용 노트북",
+   "min": 1700000,
+   "max": 2400000
+  },
+  "hdd_ext_2tb": {
+   "name": "외장하드 2TB",
+   "min": 155000,
+   "max": 230000
+  },
+  "hdd_ext_4tb": {
+   "name": "외장하드 4TB",
+   "min": 265000,
+   "max": 290000
+  },
+  "cpu_swap": {
+   "name": "CPU 단품 (같은 소켓)",
+   "min": 180000,
+   "max": 350000
+  }
+ }
+}
