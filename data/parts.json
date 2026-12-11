@@ -1,0 +1,642 @@
+{
+ "date": "2026-12-11",
+ "gpuTiers": [
+  [
+   "RTX 5090",
+   100
+  ],
+  [
+   "RTX 5080",
+   95
+  ],
+  [
+   "RTX 5070 TI",
+   88
+  ],
+  [
+   "RTX 5070",
+   82
+  ],
+  [
+   "RTX 5060 TI",
+   74
+  ],
+  [
+   "RTX 5060",
+   68
+  ],
+  [
+   "RTX 5050",
+   54
+  ],
+  [
+   "RTX 4090",
+   100
+  ],
+  [
+   "RTX 4080",
+   92
+  ],
+  [
+   "RTX 4070 TI",
+   85
+  ],
+  [
+   "RTX 4070",
+   80
+  ],
+  [
+   "RTX 4060 TI",
+   72
+  ],
+  [
+   "RTX 4060",
+   66
+  ],
+  [
+   "RTX 3090",
+   88
+  ],
+  [
+   "RTX 3080",
+   84
+  ],
+  [
+   "RTX 3070 TI",
+   77
+  ],
+  [
+   "RTX 3070",
+   75
+  ],
+  [
+   "RTX 3060 TI",
+   70
+  ],
+  [
+   "RTX 3060",
+   62
+  ],
+  [
+   "RTX 3050",
+   48
+  ],
+  [
+   "RTX 2080 TI",
+   76
+  ],
+  [
+   "RTX 2080",
+   70
+  ],
+  [
+   "RTX 2070",
+   64
+  ],
+  [
+   "RTX 2060",
+   56
+  ],
+  [
+   "GTX 1660",
+   45
+  ],
+  [
+   "GTX 1650",
+   36
+  ],
+  [
+   "GTX 1080 TI",
+   62
+  ],
+  [
+   "GTX 1080",
+   55
+  ],
+  [
+   "GTX 1070",
+   50
+  ],
+  [
+   "GTX 1060",
+   40
+  ],
+  [
+   "GTX 1050 TI",
+   28
+  ],
+  [
+   "GTX 1050",
+   24
+  ],
+  [
+   "GTX 970",
+   34
+  ],
+  [
+   "GTX 960",
+   26
+  ],
+  [
+   "GT 1030",
+   12
+  ],
+  [
+   "GT 730",
+   5
+  ],
+  [
+   "GT 710",
+   3
+  ],
+  [
+   "RX 9070 XT",
+   88
+  ],
+  [
+   "RX 9070",
+   82
+  ],
+  [
+   "RX 9060 XT",
+   68
+  ],
+  [
+   "RX 7900 XTX",
+   92
+  ],
+  [
+   "RX 7900 XT",
+   86
+  ],
+  [
+   "RX 7800 XT",
+   78
+  ],
+  [
+   "RX 7700 XT",
+   72
+  ],
+  [
+   "RX 7600",
+   62
+  ],
+  [
+   "RX 6950 XT",
+   82
+  ],
+  [
+   "RX 6900 XT",
+   80
+  ],
+  [
+   "RX 6800 XT",
+   78
+  ],
+  [
+   "RX 6800",
+   74
+  ],
+  [
+   "RX 6700 XT",
+   68
+  ],
+  [
+   "RX 6650 XT",
+   60
+  ],
+  [
+   "RX 6600 XT",
+   58
+  ],
+  [
+   "RX 6600",
+   54
+  ],
+  [
+   "RX 6500 XT",
+   30
+  ],
+  [
+   "RX 5700 XT",
+   56
+  ],
+  [
+   "RX 5600 XT",
+   50
+  ],
+  [
+   "RX 5500 XT",
+   36
+  ],
+  [
+   "RX 590",
+   40
+  ],
+  [
+   "RX 580",
+   38
+  ],
+  [
+   "RX 570",
+   34
+  ],
+  [
+   "RX 560",
+   20
+  ],
+  [
+   "ARC B580",
+   64
+  ],
+  [
+   "ARC B570",
+   58
+  ],
+  [
+   "ARC A770",
+   60
+  ],
+  [
+   "ARC A750",
+   56
+  ],
+  [
+   "ARC A580",
+   50
+  ],
+  [
+   "ARC A380",
+   28
+  ],
+  [
+   "RADEON 890M",
+   34
+  ],
+  [
+   "RADEON 880M",
+   30
+  ],
+  [
+   "RADEON 780M",
+   28
+  ],
+  [
+   "RADEON 760M",
+   24
+  ],
+  [
+   "RADEON 680M",
+   24
+  ],
+  [
+   "ARC(TM) 140V",
+   30
+  ],
+  [
+   "ARC(TM) GRAPHICS",
+   22
+  ],
+  [
+   "IRIS(R) XE",
+   14
+  ],
+  [
+   "IRIS XE",
+   14
+  ],
+  [
+   "RADEON(TM) GRAPHICS",
+   16
+  ],
+  [
+   "RADEON GRAPHICS",
+   16
+  ],
+  [
+   "VEGA",
+   14
+  ],
+  [
+   "UHD GRAPHICS",
+   8
+  ],
+  [
+   "HD GRAPHICS",
+   5
+  ],
+  [
+   "ARC A310",
+   30
+  ],
+  [
+   "GTX 1070 TI",
+   54
+  ],
+  [
+   "GTX 1630",
+   21
+  ],
+  [
+   "GTX 1650 SUPER",
+   40
+  ],
+  [
+   "GTX 1650 TI",
+   33
+  ],
+  [
+   "GTX 1660 SUPER",
+   46
+  ],
+  [
+   "RTX 2060 SUPER",
+   53
+  ],
+  [
+   "RTX 2070 SUPER",
+   58
+  ],
+  [
+   "RTX 2080 SUPER",
+   62
+  ],
+  [
+   "RTX 3080 TI",
+   83
+  ],
+  [
+   "RTX 3090 TI",
+   87
+  ],
+  [
+   "RTX 4070 SUPER",
+   79
+  ],
+  [
+   "RTX 4070 TI SUPER",
+   84
+  ],
+  [
+   "RTX 4080 SUPER",
+   88
+  ],
+  [
+   "RTX 4090 D",
+   96
+  ],
+  [
+   "RTX 5090 D",
+   100
+  ],
+  [
+   "RX 5300",
+   40
+  ],
+  [
+   "RX 5300 XT",
+   40
+  ],
+  [
+   "RX 5500",
+   44
+  ],
+  [
+   "RX 5600",
+   49
+  ],
+  [
+   "RX 5700",
+   55
+  ],
+  [
+   "RX 6300",
+   26
+  ],
+  [
+   "RX 6400",
+   32
+  ],
+  [
+   "RX 6700",
+   59
+  ],
+  [
+   "RX 6750 GRE",
+   62
+  ],
+  [
+   "RX 6750 XT",
+   63
+  ],
+  [
+   "RX 7400",
+   46
+  ],
+  [
+   "RX 7600 XT",
+   69
+  ],
+  [
+   "RX 7650 GRE",
+   67
+  ],
+  [
+   "RX 7700",
+   74
+  ],
+  [
+   "RX 7900 GRE",
+   85
+  ],
+  [
+   "RX 9050",
+   54
+  ],
+  [
+   "RX 9060",
+   66
+  ],
+  [
+   "RX 9070 GRE",
+   77
+  ]
+ ],
+ "gpuBuy": [
+  {
+   "name": "RTX 5050급",
+   "score": 54,
+   "watt": 500,
+   "price": "gpu_entry",
+   "tdp": 130.0
+  },
+  {
+   "name": "RTX 5060급",
+   "score": 68,
+   "watt": 550,
+   "price": "gpu_main",
+   "tdp": 145.0
+  },
+  {
+   "name": "RTX 5060 Ti 16GB급",
+   "score": 74,
+   "watt": 600,
+   "price": "gpu_upper",
+   "tdp": 180.0
+  },
+  {
+   "name": "RTX 5070급",
+   "score": 82,
+   "watt": 700,
+   "price": "gpu_high",
+   "tdp": 250.0
+  },
+  {
+   "name": "RTX 5070 Ti급",
+   "score": 88,
+   "watt": 750,
+   "price": "gpu_top",
+   "tdp": 300.0
+  },
+  {
+   "name": "RTX 5080급",
+   "score": 95,
+   "watt": 850,
+   "price": "gpu_ultra",
+   "tdp": 360.0
+  }
+ ],
+ "platform": {
+  "entry": {
+   "title": "보급형 보드+CPU+램(DDR5 16GB) 교체",
+   "cpu": 76,
+   "ramGB": 16,
+   "price": "platform_entry"
+  },
+  "mid": {
+   "title": "중급형 보드+CPU+램(DDR5 32GB) 교체",
+   "cpu": 88,
+   "ramGB": 32,
+   "price": "platform_mid"
+  }
+ },
+ "newPc": {
+  "office": {
+   "title": "사무용 완본체 새로 사기",
+   "detail": "최신 보급형 CPU · 램 16GB · NVMe SSD. 문서·인터넷·사진 정리까지 쾌적해요.",
+   "cpu": 76,
+   "gpu": 22,
+   "ramGB": 16,
+   "price": "newpc_office"
+  },
+  "game": {
+   "title": "게임용 완본체 새로 사기",
+   "detail": "중급 CPU · RTX 5060급 · 램 32GB · NVMe SSD",
+   "cpu": 84,
+   "gpu": 68,
+   "ramGB": 32,
+   "price": "newpc_game"
+  },
+  "creator": {
+   "title": "작업용 완본체 새로 사기",
+   "detail": "고성능 CPU · RTX 5070급 · 램 32GB 이상 · NVMe SSD",
+   "cpu": 90,
+   "gpu": 82,
+   "ramGB": 32,
+   "price": "newpc_creator"
+  },
+  "laptop_office": {
+   "title": "새 노트북 (사무·일반용)",
+   "detail": "최신 저전력 CPU · 램 16GB 이상 · NVMe SSD",
+   "cpu": 70,
+   "gpu": 24,
+   "ramGB": 16,
+   "price": "newpc_laptop_office"
+  },
+  "laptop_game": {
+   "title": "새 노트북 (게임·작업용)",
+   "detail": "RTX 5060급 노트북 · 램 16~32GB",
+   "cpu": 80,
+   "gpu": 60,
+   "ramGB": 16,
+   "price": "newpc_laptop_game"
+  }
+ },
+ "usedPolicy": {
+  "ram": {
+   "ok": "yes",
+   "min": 0.5,
+   "max": 0.65,
+   "note": "중고 램은 고장이 드물어요. 같은 규격·같은 클럭으로 맞추세요."
+  },
+  "ssd": {
+   "ok": "no",
+   "min": 0,
+   "max": 0,
+   "note": "SSD는 쓸수록 수명이 닳아요. 새 제품을 사세요."
+  },
+  "gpu": {
+   "ok": "cond",
+   "min": 0.55,
+   "max": 0.75,
+   "note": "중고 그래픽카드는 채굴 이력·남은 무상보증·직거래 작동 테스트(게임 30분)를 꼭 확인하세요."
+  },
+  "platform": {
+   "ok": "cond",
+   "min": 0.55,
+   "max": 0.7,
+   "note": "CPU는 중고도 안전한 편이고, 보드는 핀·슬롯 상태를 꼭 확인하세요."
+  },
+  "newpc": {
+   "ok": "cond",
+   "min": 0.5,
+   "max": 0.7,
+   "note": "중고 완본체는 파워 상태를 확인하고, 저장장치는 새 SSD로 바꾸는 걸 추천해요."
+  },
+  "storage": {
+   "ok": "no",
+   "min": 0,
+   "max": 0,
+   "note": "사진을 담는 하드는 중고로 사지 마세요."
+  },
+  "cpu": {
+   "ok": "yes",
+   "min": 0.55,
+   "max": 0.7,
+   "note": "CPU는 중고도 고장이 드문 편이에요. 핀 휨·쿨러 포함 여부를 확인하세요."
+  }
+ },
+ "driverLinks": {
+  "gpu": {
+   "NVIDIA": "https://www.nvidia.com/ko-kr/drivers/",
+   "AMD": "https://www.amd.com/ko/support/download/drivers.html",
+   "INTEL": "https://www.intel.co.kr/content/www/kr/ko/support/detect.html"
+  },
+  "board": {
+   "ASUS": "https://www.asus.com/kr/support/download-center/",
+   "MSI": "https://kr.msi.com/support/download",
+   "GIGABYTE": "https://www.gigabyte.com/kr/Support",
+   "ASROCK": "https://www.asrock.com/support/index.kr.asp",
+   "BIOSTAR": "https://www.biostar.com.tw/app/en/support/download.php"
+  },
+  "pc": {
+   "SAMSUNG": "https://www.samsung.com/sec/support/",
+   "LG": "https://www.lge.co.kr/support",
+   "LENOVO": "https://pcsupport.lenovo.com/kr/ko",
+   "HP": "https://support.hp.com/kr-ko/drivers",
+   "DELL": "https://www.dell.com/support/home/ko-kr",
+   "ACER": "https://www.acer.com/kr-ko/support",
+   "ASUS": "https://www.asus.com/kr/support/download-center/",
+   "MSI": "https://kr.msi.com/support/download",
+   "HANSUNG": "https://www.hansungsm.com/"
+  },
+  "windowsUpdate": "ms-settings:windowsupdate-optionalupdates",
+  "gpuDriverOldDays": 365
+ },
+ "learned": {
+  "date": "2026-12-11",
+  "cpus": 854,
+  "gpus": 156,
+  "source": "위키백과 (CC BY-SA 4.0)"
+ }
+}
