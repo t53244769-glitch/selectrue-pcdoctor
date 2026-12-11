@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-11b",
  "gpuTiers": [
   [
    "RTX 5090",
@@ -508,14 +508,14 @@
  ],
  "platform": {
   "entry": {
-   "title": "보급형 보드+CPU+램(DDR5 16GB) 교체",
-   "cpu": 76,
+   "title": "보급형 보드+CPU+램 교체 (라이젠5 7500F · B650 · DDR5 16GB)",
+   "cpu": 81,
    "ramGB": 16,
    "price": "platform_entry"
   },
   "mid": {
-   "title": "중급형 보드+CPU+램(DDR5 32GB) 교체",
-   "cpu": 88,
+   "title": "중급형 보드+CPU+램 교체 (라이젠5 9600X · B850 · DDR5 32GB)",
+   "cpu": 86,
    "ramGB": 32,
    "price": "platform_mid"
   }
@@ -634,7 +634,7 @@
   "gpuDriverOldDays": 365
  },
  "learned": {
-  "date": "2026-12-11",
+  "date": "2026-12-11b",
   "cpus": 854,
   "gpus": 156,
   "source": "위키백과 (CC BY-SA 4.0)"
